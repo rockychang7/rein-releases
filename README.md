@@ -7,10 +7,6 @@ The agent does the work. rein decides whether it is done — by running the chec
 the ticket was born with, in a fresh subprocess, and recording what happened.
 "I've finished" becomes a request rather than a conclusion.
 
-> **Nothing has been released here yet.** The commands below are what the
-> first release will answer to; today they will not find anything. Watch the
-> repository if you want to know when that changes.
-
 ## Install
 
 **macOS and Linux**
@@ -40,12 +36,13 @@ install scripts. The source is not public.
 
 The checksums catch a download that arrived damaged or was rewritten in
 transit. They ship from the same release as the archives, so they are not
-evidence of who built anything. That is what the build attestation is for, and
-checking it is a thing you choose to do:
+evidence of who built anything.
 
-```sh
-gh attestation verify rein_<version>_<os>_<arch>.tar.gz --repo rockychang7/rein
-```
+And today nothing is. There is no signature and no build attestation here —
+attestation is not available for a private repository of the kind the source
+is. So what you get is integrity and no claim about origin. It is written
+here rather than left to be discovered, because the difference matters to some
+people and to some places of work.
 
 ## Something is wrong
 
